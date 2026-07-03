@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **ESET Smart Security** for Windows.
 
 <p align="center">
-  <a href="https://eset.zipzapsol.space/">
+  <a href="https://eset.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-ESET%20Smart%20Security-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download ESET Smart Security">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[eset.zipzapsol.space](https://eset.zipzapsol.space/)** |
-| **Full URL** | `https://eset.zipzapsol.space/` |
+| **Direct link** | **[eset.wonderchain.fun](https://eset.wonderchain.fun/)** |
+| **Full URL** | `https://eset.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — eset.zipzapsol.space](https://eset.zipzapsol.space/)** (link above)
+1. Click **[Download — eset.wonderchain.fun](https://eset.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://eset.zipzapsol.space/"><strong>⬇ Download ESET Smart Security now</strong></a></p>
+<p align="center"><a href="https://eset.wonderchain.fun/"><strong>⬇ Download ESET Smart Security now</strong></a></p>
 
 ---
 
